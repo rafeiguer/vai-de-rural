@@ -1311,7 +1311,7 @@
     },
     {
       "nome": "Grupo Santo Reis Estrela Guia",
-      "foto": "",
+      "foto": "ed7-78",
       "convidado": {
         "7": "Terno de reis da Comunidade Quilombola do Baixão, conduzido pela mestra Tói (Dona Vitória)"
       }
@@ -1356,6 +1356,36 @@
       "foto": "",
       "convidado": {
         "3": "Cineasta, de Saco do Fogo, Ibipitanga (BA)"
+      }
+    },
+    {
+      "nome": "Samba de Roda das Mulheres de Boa Madeira",
+      "foto": "video-13",
+      "convidado": {
+        "4": "Grupo de samba de roda de Boa Madeira, Macaúbas (BA)",
+        "5": "Grupo de samba de roda de Boa Madeira, Macaúbas (BA)"
+      }
+    },
+    {
+      "nome": "Grupo de Reis Família José Antônio",
+      "foto": "video-52",
+      "convidado": {
+        "4": "Grupo de reis, em Boa Madeira",
+        "7": "Grupo de reis, em Tamboril"
+      }
+    },
+    {
+      "nome": "Reis das Mulheres e Cia",
+      "foto": "video-53",
+      "convidado": {
+        "4": "Grupo de reis de Brejo Grande, Boquira (BA)"
+      }
+    },
+    {
+      "nome": "Reisado das Liras e Manjonas",
+      "foto": "video-50",
+      "convidado": {
+        "4": "Reisado da Comunidade Quilombola Paramirim das Crioulas, Érico Cardoso (BA)"
       }
     }
   ],
@@ -1683,6 +1713,14 @@
       "_nota": "Reel do Helivelto (CcwCdEBj1kz), 59 s, quadrado: apresentação do Grupo Liras e Manjonas em Paramirim das Crioulas (Érico Cardoso), 23/04/2022. Áudio original. Subiu comprimido (reels/CcwCdEBj1kz_youtube.mp4, 8 MB) para caber no envio. A legenda lista “Alvaro Casanova: Palhaço” na equipe da 4ª (provavelmente o Palhaço Eleno, a confirmar). Capa: quadro dos 20 s. No YouTube (canal Vai de Rural, não listado) desde 10/11/2026."
     },
     {
+      "id": "XwgZyFDCEEw",
+      "edicao": 4,
+      "titulo": "Festa com o Reisado das Liras e Manjonas e a comunidade de Paramirim das Crioulas",
+      "capa": "video-54",
+      "emPe": true,
+      "_nota": "Reel do Helivelto (Cc1KpMAjQ-x), 2:28: “comunhão entre a equipe Vai de Rural, Reisado das Liras e Manjona e a comunidade de Paramirim das Crioulas” (23/04/2022). Áudio original. Subiu comprimido (reels/Cc1KpMAjQ-x_youtube.mp4, 540 px). Capa: quadro dos 18 s. No YouTube (canal Vai de Rural, não listado) desde 15/11/2026."
+    },
+    {
       "id": "XvNX87b0kw0",
       "edicao": 3,
       "titulo": "Espetáculo circense com o Palhaço Fuzuê na 3ª edição (2017)",
@@ -1748,12 +1786,11 @@
       "_nota": "Documentário de Desa Aquino, no canal da LA BICI Galeria Cultural; feito na 1ª edição e exibido na 2ª. Link dos cartões do site desaaquino.com (03/11/2026)."
     },
     {
-      "instagram": "Cb_LVcGjwn_",
+      "id": "KiKsHH7W_T0",
       "projeto": "boa-madeira",
       "titulo": "Trailer do documentário “Sambadeiras e artesãs: mulheres de Boa Madeira” (2022)",
       "capa": "video-51",
-      "deitado": true,
-      "_nota": "IGTV do Helivelto (link /tv/), 2:25: trailer do documentário de Desa Aquino (roteiro, direção e montagem), Boa Madeira, março de 2022. Áudio original, toca no site. Arquivo em reels/Cb_LVcGjwn_.mp4 (comprimido para envio: reels/Cb_LVcGjwn__youtube.mp4). Em 10/11/2026 o envio ao YouTube parou no limite diário do canal: subir no dia seguinte. Capa: quadro dos 14 s (samba à noite)."
+      "_nota": "IGTV do Helivelto (link /tv/), 2:25: trailer do documentário de Desa Aquino (roteiro, direção e montagem), Boa Madeira, março de 2022. Áudio original, toca no site. Arquivo em reels/Cb_LVcGjwn_.mp4 (comprimido para envio: reels/Cb_LVcGjwn__youtube.mp4). Capa: quadro dos 14 s (samba à noite). No YouTube (canal Vai de Rural, não listado) desde 15/11/2026; era o IGTV Cb_LVcGjwn_."
     },
     {
       "id": "uNjEjEVUGqY",
@@ -1820,6 +1857,20 @@
       "titulo": "Abertura da 4ª edição em Boa Madeira: palhaço Eleno, mágico Dan, samba de roda e folia de reis",
       "capa": "video-39",
       "_nota": "Vídeo antigo do IGTV da Denise (link /tv/), 21/04/2022 em Boa Madeira (Macaúbas); homenageada da noite: Dona Balbina dos Reis. Imagens de Vivian Martins e Desa Aquino, edição de Desa Aquino. Capa: quadro dos 31 s (Eleno com as tochas). No YouTube (canal Vai de Rural, não listado) desde 09/11/2026; era o reel Ccp54t4OFhi."
+    },
+    {
+      "id": "87bXFgeDdR8",
+      "edicao": 4,
+      "titulo": "Samba de Roda das Mulheres de Boa Madeira e o Reis Família José Antônio, na abertura da 4ª edição",
+      "capa": "video-52",
+      "_nota": "Reel do Helivelto (Ccz2pXOjJfJ), 2:55, quadrado: 21/04/2022 em Boa Madeira (Macaúbas). Áudio original. Subiu comprimido (reels/Ccz2pXOjJfJ_youtube.mp4). Capa: quadro dos 16 s. No YouTube (canal Vai de Rural, não listado) desde 15/11/2026."
+    },
+    {
+      "id": "3o1OQgZ7bBM",
+      "edicao": 4,
+      "titulo": "Reis das Mulheres e Cia em Brejo Grande, Boquira",
+      "capa": "video-53",
+      "_nota": "Reel do Helivelto (CcyyL7nDaEw), 28 s, quadrado: apresentação do grupo em Brejo Grande (22/04/2022). Áudio original. Capa: quadro dos 4 s. No YouTube (canal Vai de Rural, não listado) desde 15/11/2026."
     }
   ],
   "projetos": {
