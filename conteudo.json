@@ -759,16 +759,6 @@
       "legenda": "Tripulante Palhaço Eleno"
     },
     {
-      "id": "trip-34",
-      "edicao": 4,
-      "legenda": "Tripulante Dan Marques (Brasília-DF), @dan_marques_magic"
-    },
-    {
-      "id": "ed6-01",
-      "edicao": 6,
-      "legenda": "Terno de Reis da Comunidade Quilombola do Baixão"
-    },
-    {
       "id": "ed6-03",
       "edicao": 6,
       "legenda": "Samba no Baixão"
@@ -789,11 +779,6 @@
       "legenda": "Apresentação musical com tradução em Libras"
     },
     {
-      "id": "ed7-56",
-      "edicao": 7,
-      "legenda": "O público da Rural"
-    },
-    {
       "id": "mural-01",
       "edicao": 7
     },
@@ -803,10 +788,6 @@
     },
     {
       "id": "mural-04",
-      "edicao": 7
-    },
-    {
-      "id": "mural-05",
       "edicao": 7
     },
     {
@@ -924,6 +905,69 @@
       "id": "ed3-08",
       "edicao": 3,
       "legenda": "Número de circo com espada"
+    },
+    {
+      "id": "mural-21",
+      "legenda": "Rural 1ª Edição - Os personagens de Pé do Morro se reconhecem na foto da exposição durante a 1a edição da rural/ em Contagem (BA0"
+    },
+    {
+      "id": "mural-22",
+      "legenda": "Rural primeira edição viaja a Bacia do Paramirim"
+    },
+    {
+      "id": "mural-23",
+      "legenda": "Em Contagem, Rio do Pires, exibição do documentário ao próprios personagens do filme - 2013"
+    },
+    {
+      "id": "mural-24",
+      "legenda": "equipe rural e comunidade de Preá registram o momento de confraternização durante a mostra"
+    },
+    {
+      "id": "mural-25",
+      "legenda": "Performace em Tecido na 6a edição da rural na comunidade quilombola do  Baixão"
+    },
+    {
+      "id": "mural-26"
+    },
+    {
+      "id": "mural-27",
+      "legenda": "Rural - 3a edição"
+    },
+    {
+      "id": "mural-28",
+      "legenda": "número circense com o pahaço Fuzuê na rural -3a edição em preá"
+    },
+    {
+      "id": "mural-29",
+      "legenda": "Rural 1ª edição"
+    },
+    {
+      "id": "mural-30",
+      "legenda": "Rural 1ª edição, vídeo instalação "
+    },
+    {
+      "id": "mural-31",
+      "legenda": "O público se diverte com o palhaço Tiziu duranre a 6ª edição da rural,em Cachoeira das Araras, Vitória da Conquista"
+    },
+    {
+      "id": "mural-32",
+      "legenda": "Exposição de artesanato produzido pela comunidade de Boa madeira, Macaúbas, 3a edição"
+    },
+    {
+      "id": "mural-33",
+      "legenda": "Manifestação popular durante a 2a edição da rural em Canabravinha, zona rural de Paramirim"
+    },
+    {
+      "id": "mural-34",
+      "legenda": "Espetáculo com o mágico Dan, em Paramirim das Criolas, durante a 4ª edição da Rural"
+    },
+    {
+      "id": "mural-35",
+      "legenda": "Durante pré produção da Rural 5a edição, na comunidade quilombola do Preá"
+    },
+    {
+      "id": "mural-36",
+      "legenda": "Rural 6a edição, em Cachoeira das Araras. Ela se reconhece na fotografia"
     }
   ],
   "comunidades": {
