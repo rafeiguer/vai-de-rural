@@ -719,20 +719,23 @@
   "mural": [
     {
       "id": "ed1-01",
-      "edicao": 1
+      "edicao": 1,
+      "legenda": "Rural 1ª edição"
     },
     {
       "id": "ed1-03",
       "edicao": 1,
-      "legenda": "Exibição do documentário na casa do personagem Seu Zé"
+      "legenda": "Exibição do documentário na casa do personagem Seu Zé -Rural 1ª edição"
     },
     {
       "id": "ed2-01",
-      "edicao": 2
+      "edicao": 2,
+      "legenda": "Rural 3a edição"
     },
     {
       "id": "ed2-05",
-      "edicao": 2
+      "edicao": 2,
+      "legenda": "Samba de roda da comunidade quilombola do Preá - 3a edição"
     },
     {
       "id": "ed3-01",
