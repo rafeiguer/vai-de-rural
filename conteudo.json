@@ -748,16 +748,6 @@
       "legenda": "Palhaço Fuzuê e Pusa Pinaud - 3ª edição"
     },
     {
-      "id": "ed3-03",
-      "edicao": 3,
-      "legenda": "O Palhaço Fuzuê interage com o público -3ª edição"
-    },
-    {
-      "id": "ed4-01",
-      "edicao": 4,
-      "legenda": "Apresentação do mágico Dan em Boa Madeira, Macaúbas - 4ª edição"
-    },
-    {
       "id": "ed6-03",
       "edicao": 6,
       "legenda": "Samba no Baixão - 6ª edição"
@@ -771,11 +761,6 @@
       "id": "ed7-15",
       "edicao": 7,
       "legenda": "Apresentação do Terno de Reis Estrela Guia, da Comunidade Quilombola do Baixão - 7ª edição"
-    },
-    {
-      "id": "ed7-17",
-      "edicao": 7,
-      "legenda": "Apresentação musical com tradução em Libras"
     },
     {
       "id": "mural-01",
@@ -816,7 +801,7 @@
     },
     {
       "id": "mural-06",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Rural 4ª edição com o palhaço chileno Eleno"
     },
     {
       "id": "mural-07",
@@ -825,7 +810,7 @@
     },
     {
       "id": "mural-08",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": " Rural 3a edição em Boa Madeira"
     },
     {
       "id": "mural-09",
@@ -837,7 +822,7 @@
     },
     {
       "id": "mural-11",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Pusa Pinauld"
     },
     {
       "id": "mural-12",
