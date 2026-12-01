@@ -801,7 +801,8 @@
     },
     {
       "id": "mural-06",
-      "legenda": "Rural 4ª edição com o palhaço chileno Eleno"
+      "legenda": "Rural 4ª edição com o palhaço chileno Eleno",
+      "edicao": 4
     },
     {
       "id": "mural-07",
@@ -810,19 +811,23 @@
     },
     {
       "id": "mural-08",
-      "legenda": " Rural 3a edição em Boa Madeira"
+      "legenda": " Rural 3a edição em Boa Madeira",
+      "edicao": 3
     },
     {
       "id": "mural-09",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Retrospectiva da Rural",
+      "edicao": 3
     },
     {
       "id": "mural-10",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Retrospectiva da Rural",
+      "edicao": 2
     },
     {
       "id": "mural-11",
-      "legenda": "Pusa Pinauld"
+      "legenda": "Pusa Pinauld",
+      "edicao": 3
     },
     {
       "id": "mural-12",
@@ -830,35 +835,43 @@
     },
     {
       "id": "mural-13",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Cachoeira das Araras",
+      "edicao": 6
     },
     {
       "id": "mural-14",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Entrevista à TV Sudoeste durante a rural",
+      "edicao": 6
     },
     {
       "id": "mural-15",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Performance em Tecido Acrobático com Desa Aquino na comunidade quilombola do Baixão",
+      "edicao": 6
     },
     {
       "id": "mural-16",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Retrospectiva da Rural",
+      "edicao": 6
     },
     {
       "id": "mural-17",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Retrospectiva da Rural",
+      "edicao": 6
     },
     {
       "id": "mural-18",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Retrospectiva da Rural",
+      "edicao": 6
     },
     {
       "id": "mural-19",
-      "legenda": "Retrospectiva da Rural"
+      "edicao": 5,
+      "legenda": "Em Preá"
     },
     {
       "id": "mural-20",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Exibição do filme O Palhaço na comunidade quilombola do Preá",
+      "edicao": 5
     },
     {
       "id": "ed4-02",
@@ -892,58 +905,72 @@
     },
     {
       "id": "mural-21",
-      "legenda": "Rural 1ª Edição - Os personagens de Pé do Morro se reconhecem na foto da exposição durante a 1a edição da rural/ em Contagem (BA0"
+      "legenda": "Rural 1ª Edição - Os personagens de Pé do Morro se reconhecem na foto da exposição durante a 1a edição da rural/ em Contagem (BA0",
+      "edicao": 1
     },
     {
       "id": "mural-22",
-      "legenda": "Rural primeira edição viaja a Bacia do Paramirim"
+      "legenda": "Rural primeira edição viaja a Bacia do Paramirim",
+      "edicao": 1
     },
     {
       "id": "mural-23",
-      "legenda": "Em Contagem, Rio do Pires, exibição do documentário ao próprios personagens do filme - 2013"
+      "legenda": "Em Contagem, Rio do Pires, exibição do documentário ao próprios personagens do filme - 2013",
+      "edicao": 1
     },
     {
       "id": "mural-24",
-      "legenda": "equipe rural e comunidade de Preá registram o momento de confraternização durante a mostra"
+      "legenda": "equipe rural e comunidade de Preá registram o momento de confraternização durante a mostra",
+      "edicao": 3
     },
     {
       "id": "mural-25",
-      "legenda": "Performace em Tecido na 6a edição da rural na comunidade quilombola do  Baixão"
+      "legenda": "Performace em Tecido na 6a edição da rural na comunidade quilombola do  Baixão",
+      "edicao": 6
     },
     {
-      "id": "mural-26"
+      "id": "mural-26",
+      "edicao": 3
     },
     {
       "id": "mural-27",
-      "legenda": "Rural - 3a edição"
+      "legenda": "Rural - 3a edição",
+      "edicao": 3
     },
     {
       "id": "mural-28",
-      "legenda": "número circense com o pahaço Fuzuê na rural -3a edição em preá"
+      "legenda": "número circense com o pahaço Fuzuê na rural -3a edição em preá",
+      "edicao": 3
     },
     {
       "id": "mural-29",
-      "legenda": "Rural 1ª edição"
+      "legenda": "Rural 1ª edição",
+      "edicao": 1
     },
     {
       "id": "mural-30",
-      "legenda": "Rural 1ª edição, vídeo instalação "
+      "legenda": "Rural 1ª edição, vídeo instalação ",
+      "edicao": 1
     },
     {
       "id": "mural-31",
-      "legenda": "O público se diverte com o palhaço Tiziu duranre a 6ª edição da rural,em Cachoeira das Araras, Vitória da Conquista"
+      "legenda": "O público se diverte com o palhaço Tiziu duranre a 6ª edição da rural,em Cachoeira das Araras, Vitória da Conquista",
+      "edicao": 6
     },
     {
       "id": "mural-32",
-      "legenda": "Exposição de artesanato produzido pela comunidade de Boa madeira, Macaúbas, 3a edição"
+      "legenda": "Exposição de artesanato produzido pela comunidade de Boa madeira, Macaúbas, 3a edição",
+      "edicao": 3
     },
     {
       "id": "mural-33",
-      "legenda": "Manifestação popular durante a 2a edição da rural em Canabravinha, zona rural de Paramirim"
+      "legenda": "Manifestação popular durante a 2a edição da rural em Canabravinha, zona rural de Paramirim",
+      "edicao": 2
     },
     {
       "id": "mural-34",
-      "legenda": "Espetáculo com o mágico Dan, em Paramirim das Criolas, durante a 4ª edição da Rural"
+      "legenda": "Espetáculo com o mágico Dan, em Paramirim das Criolas, durante a 4ª edição da Rural",
+      "edicao": 4
     },
     {
       "id": "mural-35",
