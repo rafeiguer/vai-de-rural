@@ -859,11 +859,6 @@
       "edicao": 6
     },
     {
-      "id": "mural-18",
-      "legenda": "Retrospectiva da Rural",
-      "edicao": 6
-    },
-    {
       "id": "mural-19",
       "edicao": 5,
       "legenda": "Em Preá"
@@ -974,11 +969,13 @@
     },
     {
       "id": "mural-35",
-      "legenda": "Durante pré produção da Rural 5a edição, na comunidade quilombola do Preá"
+      "legenda": "Durante pré produção da Rural 5a edição, na comunidade quilombola do Preá",
+      "edicao": 5
     },
     {
       "id": "mural-36",
-      "legenda": "Rural 6a edição, em Cachoeira das Araras. Ela se reconhece na fotografia"
+      "legenda": "Rural 6a edição, em Cachoeira das Araras. Ela se reconhece na fotografia",
+      "edicao": 6
     }
   ],
   "comunidades": {
