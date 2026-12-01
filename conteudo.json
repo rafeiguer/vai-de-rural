@@ -740,41 +740,37 @@
     {
       "id": "ed3-01",
       "edicao": 3,
-      "legenda": "Palhaço Fuzuê e Pusa Pinaud"
+      "legenda": "Palhaço Fuzuê e Pusa Pinaud - 3a edição"
     },
     {
       "id": "ed3-06",
-      "edicao": 3
+      "edicao": 3,
+      "legenda": "Palhaço Fuzuê e Pusa Pinaud - 3ª edição"
     },
     {
       "id": "ed3-03",
       "edicao": 3,
-      "legenda": "O Palhaço Fuzuê interage com o público"
+      "legenda": "O Palhaço Fuzuê interage com o público -3ª edição"
     },
     {
       "id": "ed4-01",
       "edicao": 4,
-      "legenda": "Apresentação do mágico Dan em Boa Madeira, Macaúbas"
-    },
-    {
-      "id": "trip-33",
-      "edicao": 4,
-      "legenda": "Tripulante Palhaço Eleno"
+      "legenda": "Apresentação do mágico Dan em Boa Madeira, Macaúbas - 4ª edição"
     },
     {
       "id": "ed6-03",
       "edicao": 6,
-      "legenda": "Samba no Baixão"
+      "legenda": "Samba no Baixão - 6ª edição"
     },
     {
       "id": "ed7-55",
       "edicao": 7,
-      "legenda": "Crianças da Comunidade Quilombola do Baixão"
+      "legenda": "Crianças da Comunidade Quilombola do Baixão - 7ª edição"
     },
     {
       "id": "ed7-15",
       "edicao": 7,
-      "legenda": "Apresentação do Terno de Reis Estrela Guia, da Comunidade Quilombola do Baixão"
+      "legenda": "Apresentação do Terno de Reis Estrela Guia, da Comunidade Quilombola do Baixão - 7ª edição"
     },
     {
       "id": "ed7-17",
@@ -824,7 +820,7 @@
     },
     {
       "id": "mural-07",
-      "legenda": "Cinema sob o céu estrelado",
+      "legenda": "Cinema sob o céu estrelado - 2ª edição, em Morro do Fogo",
       "edicao": 2
     },
     {
