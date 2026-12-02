@@ -598,12 +598,12 @@
       "pendente": false,
       "fotos": [
         {
-          "id": "ed7-55",
-          "legenda": "Crianças da Comunidade Quilombola do Baixão"
-        },
-        {
           "id": "ed7-15",
           "legenda": "Apresentação do Terno de Reis Estrela Guia, da Comunidade Quilombola do Baixão"
+        },
+        {
+          "id": "ed7-55",
+          "legenda": "Crianças da Comunidade Quilombola do Baixão"
         },
         {
           "id": "ed7-60"
