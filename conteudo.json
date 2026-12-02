@@ -979,15 +979,18 @@
     },
     {
       "id": "mural-37",
-      "edicao": 6
+      "edicao": 6,
+      "legenda": "Rural 6a edição, em Baixão"
     },
     {
       "id": "mural-38",
-      "edicao": 6
+      "edicao": 6,
+      "legenda": "Rural 6a edição, em Baixão"
     },
     {
       "id": "mural-39",
-      "edicao": 6
+      "edicao": 6,
+      "legenda": "Rural 6a edição, em Baixão"
     },
     {
       "id": "mural-40",
@@ -999,11 +1002,13 @@
     },
     {
       "id": "mural-42",
-      "edicao": 6
+      "edicao": 6,
+      "legenda": "Rural 6a edição, em Baixão"
     },
     {
       "id": "mural-43",
-      "edicao": 6
+      "edicao": 6,
+      "legenda": "Rural 6a edição, em Cachoeira das Araras"
     },
     {
       "id": "mural-44",
@@ -1116,6 +1121,32 @@
     {
       "id": "mural-71",
       "edicao": 5
+    },
+    {
+      "id": "mural-72",
+      "edicao": 5
+    },
+    {
+      "id": "mural-73",
+      "edicao": 6
+    },
+    {
+      "id": "mural-74"
+    },
+    {
+      "id": "mural-75"
+    },
+    {
+      "id": "mural-76",
+      "edicao": 6
+    },
+    {
+      "id": "mural-77",
+      "edicao": 6
+    },
+    {
+      "id": "mural-78",
+      "edicao": 6
     }
   ],
   "comunidades": {
