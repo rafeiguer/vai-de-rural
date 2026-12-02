@@ -163,8 +163,15 @@
         {
           "id": "ed1-03",
           "legenda": "Exibição do documentário na casa do personagem Seu Zé"
+        },
+        {
+          "id": "ed1-05"
+        },
+        {
+          "id": "ed1-06"
         }
-      ]
+      ],
+      "release": []
     },
     {
       "n": 2,
@@ -212,22 +219,12 @@
           "legenda": "A Rural viaja pela Bacia do Paramirim"
         },
         {
-          "id": "ed2-03",
-          "legenda": "Músicos com pífano e zabumba"
-        },
-        {
-          "id": "ed2-04",
-          "legenda": "Exposição fotográfica na cerca"
-        },
-        {
-          "id": "ed2-05"
-        },
-        {
           "id": "mural-07",
           "legenda": "Cinema sob o céu estrelado"
         }
       ],
-      "_nota": "ed2-03 a 05: prints do Instagram enviados em 08/10/2026 (contador do canto recortado)."
+      "_nota": "ed2-03 a 05: prints do Instagram enviados em 08/10/2026 (contador do canto recortado).",
+      "release": []
     },
     {
       "n": 3,
@@ -307,6 +304,12 @@
         {
           "id": "ed3-08",
           "legenda": "Número de circo com espada"
+        },
+        {
+          "id": "ed3-09"
+        },
+        {
+          "id": "ed3-10"
         }
       ],
       "_nota": "ed3-04 a 06: vieram junto das fotos da 2ª, mas o banner (14 de maio, Preá...) e o lugar (mesma igrejinha e lona da ed3-01) são da 3ª."
@@ -570,21 +573,18 @@
       "pendente": false,
       "fotos": [
         {
-          "id": "ed7-15",
-          "legenda": "Apresentação do Terno de Reis Estrela Guia, da Comunidade Quilombola do Baixão"
-        },
-        {
           "id": "ed7-55",
           "legenda": "Crianças da Comunidade Quilombola do Baixão"
+        },
+        {
+          "id": "ed7-15",
+          "legenda": "Apresentação do Terno de Reis Estrela Guia, da Comunidade Quilombola do Baixão"
         },
         {
           "id": "ed7-60"
         },
         {
           "id": "ed7-61"
-        },
-        {
-          "id": "ed7-57"
         },
         {
           "id": "ed7-52"
@@ -598,29 +598,11 @@
           "legenda": "O público da Rural"
         },
         {
-          "id": "ed7-58"
-        },
-        {
-          "id": "ed7-59"
-        },
-        {
           "id": "ed7-62",
           "legenda": "Na Comunidade Quilombola do Baixão, em Vitória da Conquista"
         },
         {
           "id": "ed7-19"
-        },
-        {
-          "id": "ed7-16",
-          "legenda": "Apresentação musical de Cauê"
-        },
-        {
-          "id": "ed7-17",
-          "legenda": "Apresentação musical com tradução em Libras"
-        },
-        {
-          "id": "ed7-21",
-          "legenda": "Tradução em Libras durante a Rural"
         },
         {
           "id": "ed7-53",
@@ -634,9 +616,6 @@
           "id": "ed7-29"
         },
         {
-          "id": "ed7-36"
-        },
-        {
           "id": "ed7-38"
         },
         {
@@ -646,11 +625,11 @@
           "id": "ed7-47"
         },
         {
-          "id": "ed7-50"
-        },
-        {
           "id": "ed7-63",
           "legenda": "O público da Rural na Escola Municipal Orlando Spínola (foto: Erica Daniela)"
+        },
+        {
+          "id": "ed7-50"
         },
         {
           "id": "ed7-64",
@@ -727,10 +706,6 @@
         {
           "id": "ed7-82",
           "legenda": "Retrato na 7ª edição (foto: Erica Daniela)"
-        },
-        {
-          "id": "ed7-83",
-          "legenda": "Card da artista circense Denise Santos, em Tamboril (13/09/2025)"
         }
       ],
       "_nota": "Texto a partir do release da 7ª (\"VAI DE RURAL 2026 RELEASE 2.pdf\", 09/10/2026). Fotos do Drive com o nome da 7ª (sem as cópias com outro nome) e só seis das _MG sem nome, as que mostram o público junto do palhaço. ed7-63 a 82: post de encerramento da Denise no Instagram (DWWPScykZpN), fotos de Erica Daniela, baixadas em 640 px (02/11/2026)."
