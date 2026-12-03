@@ -1193,18 +1193,35 @@ function iniciar(CONTEUDO, fotosPrevia) {
      [{ id, href, rotulo }] para levar a outro lugar (Tripulantes) ou [{ video, e }] (índice em VIDS:
      mostra a miniatura do YouTube e abre o vídeo); sem itens,
      usa as fotos da colagem e a primeira de cada edição (ou o cartaz, se ela não tem foto). As posições são calculadas em ligarCarrossel(). */
+  /* Roda a partir de uma lista de fotos escolhida pela produção (a colagem do Início, o Mural): as fotos
+     são agrupadas por edição; cada edição (e o grupo das sem edição) ganha um lugar na roda, com uma foto
+     sorteada do grupo, até `max` lugares. Cada lugar depois vai trocando entre as fotos do seu grupo
+     (data-troca), então todas as fotos escolhidas acabam aparecendo. Grupo com uma foto só usa também
+     as fotos da edição para trocar. Edição que não está na lista entra com a primeira foto dela (ou o cartaz). */
+  const edDaFotoQualquer = id => EDS.find(e => e.fotos.some(f => f.id === id) || e.cartaz === id) ||
+    ed((MURAL.find(f => f.id === id) || {}).edicao);
+  function rodaDeFotos(pool, max = 12) {
+    const grupos = new Map();
+    pool.forEach(({ id, e }) => { const k = e ? e.n : 0; if (!grupos.has(k)) grupos.set(k, { e, ids: [] }); const g = grupos.get(k); if (!g.ids.includes(id)) g.ids.push(id); });
+    EDS.forEach(e => { if (!grupos.has(e.n)) { const id = e.fotos[0] ? e.fotos[0].id : e.cartaz; if (id) grupos.set(e.n, { e, ids: [id] }); } });
+    grupos.forEach(g => { if (g.e && g.ids.length < 2) g.e.fotos.forEach(f => g.ids.includes(f.id) || g.ids.push(f.id)); });
+    // as sem edição (fotos de capa escolhidas pela produção) primeiro, depois da edição mais recente à mais antiga
+    const ordem = [...grupos.keys()].sort((a, b) => (a === 0 ? -1 : b === 0 ? 1 : b - a)), sorte = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+    const filas = new Map(ordem.map(k => [k, sorte(grupos.get(k).ids)])), itens = [];
+    for (let rodada = 0; itens.length < max && [...filas.values()].some(q => q.length); rodada++)
+      for (const k of ordem) { const q = filas.get(k); if (q.length && itens.length < max) itens.push({ id: q.shift(), e: grupos.get(k).e, troca: grupos.get(k).ids }); }
+    return itens;
+  }
   function carrossel(lista) {
     const vistas = new Set();
-    const itens = (lista || [...P.colagem.map(id => ({ id, e: EDS.find(e => e.fotos.some(f => f.id === id)) })),
-                             // edição sem fotos (a 5ª, por enquanto) entra com o cartaz, para nenhuma faltar
-                             ...EDS.filter(e => e.fotos[0] || e.cartaz).map(e => ({ id: e.fotos[0] ? e.fotos[0].id : e.cartaz, e }))])
+    const itens = (lista || rodaDeFotos(P.colagem.map(id => ({ id, e: edDaFotoQualquer(id) }))))
       .filter(it => it.video != null || (!vistas.has(it.id) && vistas.add(it.id)));
     const play = `<span class="carrossel__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>`;
     return `<div class="carrossel" data-carrossel aria-label="${itens.some(it => it.video != null) ? "Vídeos das edições" : "Fotos das edições"}">
       ${itens.map((it, k) => `${it.video != null
         ? `<a class="carrossel__foto" href="#/videos" data-video="${it.video}" aria-label="${esc(`Assistir: ${tituloVideo(VIDS[it.video])}`)}">
         <img src="${miniVideo(VIDS[it.video])}" alt="" ${k === 0 ? 'fetchpriority="high"' : ""} decoding="async">${play}`
-        : `<a class="carrossel__foto" href="${it.href || (it.e ? `#/edicao/${it.e.n}` : "#/edicoes")}"${it.e && !it.href ? ` data-ed="${it.e.n}"` : ""}
+        : `<a class="carrossel__foto" href="${it.href || (it.e ? `#/edicao/${it.e.n}` : "#/edicoes")}"${it.e && !it.href ? ` data-ed="${it.e.n}"` : ""}${it.troca && it.troca.length > 1 ? ` data-troca="${it.troca.join(",")}"` : ""}
           aria-label="${esc(it.rotulo || (it.e ? `Foto da ${rotuloEd(it.e)}` : "Foto da mostra"))}">
         ${imgFoto(it.id, 700, "", k === 0 ? 'fetchpriority="high" loading="eager"' : 'loading="eager"')}`}
         ${it.e ? `<span class="carrossel__ed" style="--c:${it.e.cor};--t:${it.e.tinta}">${it.e.n}ª</span>` : ""}
@@ -1328,9 +1345,12 @@ function iniciar(CONTEUDO, fotosPrevia) {
 
     // Cada foto de edição troca sozinha, a cada 4–9 s, por outra sorteada da mesma edição (sem repetir
     // a que outra foto da roda já mostra). A nova é baixada antes, e a troca é um esmaecer rápido.
-    const trocas = fotos.filter(f => f.dataset.ed).map(f => {
+    // Troca entre as fotos do grupo do lugar (data-troca: as escolhidas para este carrossel);
+    // sem a lista, entre as fotos da edição.
+    const trocas = fotos.filter(f => f.dataset.troca || f.dataset.ed).map(f => {
       const e = ed(+f.dataset.ed), img = $("img", f);
-      const srcs = (e?.fotos || []).map(x => foto(x.id, 700));
+      const ids = f.dataset.troca ? f.dataset.troca.split(",") : (e?.fotos || []).map(x => x.id);
+      const srcs = ids.map(id => foto(id, 700));
       return img && srcs.length > 1 ? { img, srcs } : null;
     }).filter(Boolean);
     const trocar = t => {
@@ -1649,16 +1669,8 @@ function iniciar(CONTEUDO, fotosPrevia) {
 
     mural() {
       // Carrossel do Mural: até 8 fotos, alternando as edições para a roda mostrar a variedade.
-      // Toda edição entra na roda: a que não tem foto no Mural usa a primeira foto dela (ou o cartaz).
-      const muralCarrossel = () => {
-        const porEd = {};
-        MURAL.forEach(f => (porEd[f.edicao || 0] ??= []).push(f.id));
-        EDS.forEach(e => { if (!porEd[e.n]) { const id = e.fotos[0] ? e.fotos[0].id : e.cartaz; if (id) porEd[e.n] = [id]; } });
-        const filas = Object.keys(porEd).sort((a, b) => b - a).map(n => porEd[n].map(id => ({ id, e: ed(Number(n)) }))), itens = [];
-        const max = Math.max(8, filas.length);
-        for (let k = 0; itens.length < max && filas.some(q => q[k]); k++) filas.forEach(q => q[k] && itens.length < max && itens.push(q[k]));
-        return itens;
-      };
+      // Fotos do próprio Mural, sorteadas por edição; cada lugar vai trocando entre as fotos do Mural daquela edição.
+      const muralCarrossel = () => rodaDeFotos(MURAL.map(f => ({ id: f.id, e: ed(f.edicao) })), 10);
       const comEd = [...new Set(MURAL.map(f => f.edicao).filter(n => ed(n)))].sort((a, b) => a - b);
       const cores = ["var(--sol)", "var(--rosa)", "var(--ceu)"];
       return `
