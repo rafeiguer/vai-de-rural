@@ -500,6 +500,8 @@ body.com-fundo .painel.texto-longo {
 .credito { display: grid; gap: .15rem; margin: 0 auto 2.2rem; max-width: 34rem; }
 .credito__funcao { font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; color: #aab2e6; }
 .credito__nome { font-size: clamp(1.35rem, 3.6vw, 1.8rem); font-weight: 700; line-height: 1.2; }
+.credito--site { margin-top: 3.4rem; }
+.credito__frase { margin-top: .35rem; font-style: italic; font-size: .98rem; line-height: 1.45; color: #c9cdee; }
 .creditos__fim { margin: 4rem 0 0; font-family: var(--display); font-size: clamp(1.6rem, 5vw, 2.4rem); color: var(--sol); }
 @media (prefers-reduced-motion: reduce) {
   .creditos { height: auto; -webkit-mask-image: none; mask-image: none; }
@@ -1831,6 +1833,11 @@ function iniciar(CONTEUDO, fotosPrevia) {
                   ${linhas(p).map(l => `<span class="credito__funcao">${esc(l)}</span>`).join("")}
                   <span class="credito__nome">${esc(p.nome)}</span>
                 </div>`).join("")}
+                ${P.creditoSite ? `<div class="credito credito--site">
+                  <span class="credito__funcao">${esc(P.creditoSite.funcao)}</span>
+                  <span class="credito__nome">${esc(P.creditoSite.nome)}</span>
+                  ${P.creditoSite.frase ? `<span class="credito__frase">${esc(P.creditoSite.frase)}</span>` : ""}
+                </div>` : ""}
                 <p class="creditos__fim">Obrigado!</p>
               </div>`).join("")}
             </div>

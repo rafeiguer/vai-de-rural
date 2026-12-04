@@ -146,7 +146,12 @@
         "A Rural, em suas edições, contou com apoio financeiro do Governo Federal e do Governo da Bahia através de editais culturais como o Edital Territórios Culturais e o Edital Audiovisual Geraldo Sarno, e também através da Lei Paulo Gustavo e da Lei Aldir Blanc."
       ]
     ],
-    "_nota": "textoSobre, 5º parágrafo: o nome do projeto Um olhar sobre Boa Madeira leva à página #/boa-madeira (02/11/2026). parceiros: o terceiro item (opcional) é o logo, em versão clara para o fundo anil do rodapé."
+    "_nota": "textoSobre, 5º parágrafo: o nome do projeto Um olhar sobre Boa Madeira leva à página #/boa-madeira (02/11/2026). parceiros: o terceiro item (opcional) é o logo, em versão clara para o fundo anil do rodapé.",
+    "creditoSite": {
+      "funcao": "Site e desenvolvimento",
+      "nome": "Rafael Pantanin Guideti",
+      "frase": "Construiu esta estrada na internet para a Rural seguir viajando de tela em tela, até onde o sinal alcançar."
+    }
   },
   "edicoes": [
     {
@@ -675,7 +680,7 @@
           "legenda": "Público da Comunidade Quilombola do Baixão"
         }
       ],
-      "_nota": "A 6ª (novembro de 2024) aconteceu antes da 5ª (março de 2025): a numeração segue os editais, não o calendário. \"Samba Baixao\" no Drive: fotos de 21/11/2024 (20h16 a 20h44), mesma câmera do Terno de Reis. Cards ed6-05..07 da pasta “Cards e releases” do Drive da Denise (03/12/2026); a oficina Cinema de Bolso foi posta na 6ª pela data e pelo lugar (Pradoso, Vitória da Conquista) — a confirmar. Fotos ed6-08 a ed6-21 (04/12/2026): pasta RURAL SITE FOTOS do Drive (346 arquivos), conferida foto a foto por semelhança com as que já estavam no site; entraram as que faltavam, sem cópias nem quase iguais."
+      "_nota": "A 6ª (novembro de 2024) aconteceu antes da 5ª (março de 2025): a numeração segue os editais, não o calendário. \"Samba Baixao\" no Drive: fotos de 21/11/2024 (20h16 a 20h44), mesma câmera do Terno de Reis. Cards ed6-05..07 da pasta “Cards e releases” do Drive da Denise (03/12/2026); a oficina Cinema de Bolso é da 6ª: confirmado pela legenda do reel DFs2U8bNZ1F (vídeo 2pYaRh2PAN4), 04/12/2026. Fotos ed6-08 a ed6-21 (04/12/2026): pasta RURAL SITE FOTOS do Drive (346 arquivos), conferida foto a foto por semelhança com as que já estavam no site; entraram as que faltavam, sem cópias nem quase iguais."
     },
     {
       "n": 7,
@@ -2971,6 +2976,14 @@
       "emPe": true
     },
     {
+      "instagram": "DVqXTLUj_ve",
+      "edicao": 7,
+      "titulo": "Helivelto Lima, convidado da Rural na continuação da 7ª edição",
+      "capa": "video-63",
+      "abreNoInstagram": true,
+      "_nota": "Reel do Helivelto com a Denise (legenda: \"Vai de Rural, 7ª edição, continuação\"). Música licenciada (Shen Lab, \"Sexy Blues\"): só toca no Instagram. Pedido da produção em 04/12/2026."
+    },
+    {
       "id": "360BTXOjb8Q",
       "edicao": 5,
       "titulo": "Chamada da 5ª edição: “Respeitável público, rufem os tambores, a Rural está chegando!”",
@@ -3203,14 +3216,103 @@
       "titulo": "Apresentação de tecido marinho na Comunidade Quilombola do Preá"
     },
     {
+      "instagram": "DINNoUXRnDM",
+      "edicao": 5,
+      "titulo": "Live da 5ª edição, com tradução em Libras",
+      "capa": "video-58",
+      "_nota": "Live da Denise no Instagram (1 h); a produção indicou \"Live 5ª edição\". Pedido da produção em 04/12/2026."
+    },
+    {
+      "instagram": "DHLZfgQRc-k",
+      "edicao": 5,
+      "titulo": "Acrobacia em dupla na Comunidade Quilombola do Preá",
+      "capa": "video-59",
+      "abreNoInstagram": true,
+      "_nota": "Reel da Denise; a produção indicou \"Rural 5ª edição, comunidade quilombola do Preá\". O /embed/ não traz o vídeo (só \"Assistir no Instagram\"), por isso abre no Instagram. Pedido da produção em 04/12/2026."
+    },
+    {
+      "instagram": "DHGBbTvx-Gi",
+      "edicao": 5,
+      "titulo": "Entrevista com o palhaço Milo Peligro",
+      "capa": "video-60",
+      "_nota": "Reel da Denise (7 min); a produção indicou \"5ª edição, entrevista com palhaço Peligro\". Pedido da produção em 04/12/2026."
+    },
+    {
+      "instagram": "DHENb-xxSec",
+      "edicao": 5,
+      "titulo": "Podcast da 5ª edição",
+      "capa": "video-61",
+      "_nota": "Reel da Denise (45 min, em estúdio); a produção indicou \"5ª edição podcast\". Pedido da produção em 04/12/2026."
+    },
+    {
       "id": "-k5pVTTLNdQ",
       "edicao": 3,
-      "titulo": "Entrevista com o Palhaço Fuzuê / Circo no Cinema"
+      "titulo": "Entrevista com o Palhaço Fuzuê / Circo no Cinema",
+      "_nota": "O post BUGS61wjkpc (primeira parada em Preá, com o Fuzuê) repete a cena do picadeiro deste vídeo: subiu no YouTube (QNyGHtgkjzY) mas ficou fora do site (04/12/2026)."
+    },
+    {
+      "id": "zz4ikDJzKzs",
+      "edicao": 3,
+      "titulo": "Sessão de “Vaqueiro do Nordeste” (1999) em Saco do Fogo, Ibipitanga",
+      "capa": "video-64",
+      "_nota": "Post da Denise (2017). Legenda: filme rodado na própria comunidade, dirigido por Dario João de Souza (Preto de Roxo), com os moradores como atores; a praça lotou. Pedido da produção em 04/12/2026. No YouTube (canal Vai de Rural, não listado) desde 04/12/2026; era o reel/post BU1-3A6DIw8.",
+      "emPe": true
+    },
+    {
+      "id": "bHPQJTbg_xw",
+      "edicao": 3,
+      "titulo": "Circo e cinema na pracinha de Saco do Fogo, com o número “Caminhante das Estrelas”, de Pusa Pinaud",
+      "capa": "video-65",
+      "_nota": "Post da Denise (2017). Pedido da produção em 04/12/2026. No YouTube (canal Vai de Rural, não listado) desde 04/12/2026; era o reel/post BUI111tjcH9."
+    },
+    {
+      "id": "7dwoq4ZVNvc",
+      "edicao": 3,
+      "titulo": "Trio Mata Branca em Pajeú e Macaúbas",
+      "capa": "video-67",
+      "_nota": "Post da Denise (2017): composições sobre a realidade do povo sertanejo. Pedido da produção em 04/12/2026. No YouTube (canal Vai de Rural, não listado) desde 04/12/2026; era o reel/post BUt88GfDKGO."
+    },
+    {
+      "id": "VTGdtiBNvzk",
+      "edicao": 3,
+      "titulo": "Exposição fotográfica com fotógrafos de Macaúbas",
+      "capa": "video-68",
+      "_nota": "Post da Denise (2017): curadoria e concepção do artista Purki, finalização da estilista Ronia Oliveira. Pedido da produção em 04/12/2026. No YouTube (canal Vai de Rural, não listado) desde 04/12/2026; era o reel/post BUxaKupDNkf."
+    },
+    {
+      "id": "dYEO_kmEyWg",
+      "edicao": 3,
+      "titulo": "Momentos da Rural em Boa Madeira: circo e natureza",
+      "capa": "video-69",
+      "_nota": "Post da Denise (2017); a produção indicou \"Rural 3ª edição, Boa Madeira\". Pedido da produção em 04/12/2026. No YouTube (canal Vai de Rural, não listado) desde 04/12/2026; era o reel/post BU4fVvpDrRx."
     },
     {
       "id": "Bc9Vgns9u7A",
       "edicao": 6,
       "titulo": "Apresentação do grupo de samba de roda da Comunidade Quilombola do Baixão"
+    },
+    {
+      "id": "_XpI4skiJxA",
+      "edicao": 6,
+      "titulo": "Performance em tecido acrobático com Desa Aquino na Comunidade Quilombola do Baixão",
+      "capa": "video-55",
+      "_nota": "Reel da Denise; a produção indicou \"Vídeo na 6ª edição da Rural em comunidade quilombola do Baixão\". Pedido da produção em 04/12/2026. No YouTube (canal Vai de Rural, não listado) desde 04/12/2026; era o reel/post DMnluS-xXE0.",
+      "emPe": true
+    },
+    {
+      "id": "Dr0IO9KyeAc",
+      "edicao": 6,
+      "titulo": "Roda de capoeira na Comunidade Quilombola Cachoeira das Araras",
+      "capa": "video-56",
+      "_nota": "Reel da Denise (3 min); a produção indicou \"6ª edição, Cachoeira das Araras\". Pedido da produção em 04/12/2026. No YouTube (canal Vai de Rural, não listado) desde 04/12/2026; era o reel/post DCmh5RpPUtq.",
+      "emPe": true
+    },
+    {
+      "id": "2pYaRh2PAN4",
+      "edicao": 6,
+      "titulo": "Resultado da oficina “Cinema de Bolso”, com Patrícia Moreira, no Pradoso",
+      "capa": "video-57",
+      "_nota": "Reel da Denise: vídeos dos alunos da oficina de 14/11/2024 na Escola Municipal José Rodrigues do Prado (Pradoso, Vitória da Conquista), contrapartida da 6ª edição. A legenda confirma que a oficina é da 6ª. Pedido da produção em 04/12/2026. No YouTube (canal Vai de Rural, não listado) desde 04/12/2026; era o reel/post DFs2U8bNZ1F."
     },
     {
       "instagram": "DHRFV0TMxOw",
@@ -3320,6 +3422,15 @@
       "capa": "video-46",
       "abreNoInstagram": true,
       "_nota": "Reel do Helivelto (@heliveltoolima), sem legenda: a capela de Boa Madeira com o card da 2ª edição do projeto “Um olhar sobre Boa Madeira” (agosto de 2024). Música licenciada (José Miguel Wisnik e Tom Zé, “Xiquexique”), por isso abre no Instagram e não dá para baixar. Capa do Instagram sem as faixas pretas (10/11/2026)."
+    },
+    {
+      "id": "edq59QTMT0g",
+      "edicao": null,
+      "projeto": "boa-madeira",
+      "titulo": "Entrevista na rádio Macaúbas FM sobre a 2ª edição de “Um olhar sobre Boa Madeira”",
+      "capa": "video-62",
+      "_nota": "Reel da Denise, véspera da festa de 17/08/2024; a produção pediu na página Um olhar sobre Boa Madeira. Pedido da produção em 04/12/2026. No YouTube (canal Vai de Rural, não listado) desde 04/12/2026; era o reel/post C-v-XiVsuc0.",
+      "emPe": true
     },
     {
       "id": "IxBvvXSzH98",
