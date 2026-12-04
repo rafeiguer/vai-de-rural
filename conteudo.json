@@ -3371,8 +3371,25 @@
           "videoRotulo": "Assistir ao documentário"
         }
       ],
-      "fotos": [],
-      "_nota": "Página #/boa-madeira, criada em 02/11/2026. Texto montado com o que já havia no site (release da 7ª: bio do Helivelto cita o Prêmio Cultura na Palma da Mão 2022; texto de Boa Madeira em comunidades) e a legenda do reel da 2ª edição. 1ª edição: Prêmio Cultura na Palma da Mão (Secult-BA, Lei Aldir Blanc), confirmado pela legenda do vídeo CbTbB0ZOJTE (2022). Texto revisto com a legenda do reel da exposição (C_Dlbk-OeJr): oficina de fotografia com jovens, protagonismo das mulheres. Em 03/11/2026: cartazes (bm-01, bm-02), textos e o documentário vieram dos cartões do site da Denise (desaaquino.com). Parágrafo do documentário: legenda do trailer no IGTV do Helivelto (Cb_LVcGjwn_), 10/11/2026."
+      "fotos": [
+        {
+          "id": "bm-03",
+          "legenda": "Tambor, caxixis e cestaria de Boa Madeira (1ª edição, 2022)"
+        },
+        {
+          "id": "bm-04",
+          "legenda": "Gravação do documentário diante da exposição de fotos (1ª edição, 2022)"
+        },
+        {
+          "id": "bm-05",
+          "legenda": "Entrevista para o documentário “Sambadeiras e artesãs: mulheres de Boa Madeira” (1ª edição, 2022)"
+        },
+        {
+          "id": "bm-06",
+          "legenda": "Chapéus e cestos de palha das artesãs de Boa Madeira (1ª edição, 2022)"
+        }
+      ],
+      "_nota": "Página #/boa-madeira, criada em 02/11/2026. Texto montado com o que já havia no site (release da 7ª: bio do Helivelto cita o Prêmio Cultura na Palma da Mão 2022; texto de Boa Madeira em comunidades) e a legenda do reel da 2ª edição. 1ª edição: Prêmio Cultura na Palma da Mão (Secult-BA, Lei Aldir Blanc), confirmado pela legenda do vídeo CbTbB0ZOJTE (2022). Texto revisto com a legenda do reel da exposição (C_Dlbk-OeJr): oficina de fotografia com jovens, protagonismo das mulheres. Em 03/11/2026: cartazes (bm-01, bm-02), textos e o documentário vieram dos cartões do site da Denise (desaaquino.com). Parágrafo do documentário: legenda do trailer no IGTV do Helivelto (Cb_LVcGjwn_), 10/11/2026. Fotos bm-03..06: galeria do projeto no site desaaquino.com (cards do Prêmio Cultura na Palma da Mão), pedidas pela Denise em 04/12/2026."
     }
   }
 }
