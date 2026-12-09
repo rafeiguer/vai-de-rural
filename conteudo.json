@@ -12,7 +12,7 @@
     "lema": "É no pé do morro, é lá no cafundó",
     "colagem": [
       "ed1-01",
-      "ed7-15",
+      "mural-79",
       "ed7-55",
       "capa-01",
       "capa-02",
@@ -28,12 +28,12 @@
       "capa-12",
       "ed3-04",
       "ed2-03",
-      "mural-07",
+      "ed2-09",
       "ed7-68",
-      "ed7-63",
+      "mural-75",
       "ed7-64",
-      "ed7-67",
-      "ed7-74",
+      "mural-94",
+      "mural-74",
       "mural-25",
       "mural-21",
       "ed3-08",
@@ -41,7 +41,7 @@
       "mural-23",
       "mural-24",
       "mural-08",
-      "mural-09",
+      "ed3-03",
       "mural-26",
       "mural-11",
       "capa-13",
@@ -191,7 +191,7 @@
           "legenda": "A Rural viaja pela Bacia do Paramirim"
         },
         {
-          "id": "ed1-02",
+          "id": "mural-22",
           "legenda": "A Rural viaja pela Bacia do Paramirim"
         },
         {
@@ -202,16 +202,19 @@
           "id": "ed1-05"
         },
         {
-          "id": "ed1-06"
+          "id": "mural-57"
         },
         {
-          "id": "ed1-07"
+          "id": "mural-29",
+          "legenda": "Rural 1ª edição"
         },
         {
-          "id": "ed1-08"
+          "id": "mural-23",
+          "legenda": "Em Contagem, Rio do Pires, exibição do documentário ao próprios personagens do filme - 2013"
         },
         {
-          "id": "ed1-09"
+          "id": "mural-30",
+          "legenda": "Rural 1ª edição, vídeo instalação "
         },
         {
           "id": "ed1-10",
@@ -263,26 +266,20 @@
       "pendente": false,
       "fotos": [
         {
-          "id": "ed2-01",
-          "legenda": "A Rural viaja pela Bacia do Paramirim"
-        },
-        {
-          "id": "mural-07",
+          "id": "ed2-09",
           "legenda": "Cinema sob o céu estrelado"
         },
         {
-          "id": "ed2-06"
+          "id": "ed2-06",
+          "legenda": "Retrospectiva da Rural"
         },
         {
-          "id": "ed2-07"
+          "id": "mural-33",
+          "legenda": "Manifestação popular durante a 2a edição da rural em Canabravinha, zona rural de Paramirim"
         },
         {
           "id": "ed2-08",
           "legenda": "Apresentação dos Reis da comunidade, em Canabravinha"
-        },
-        {
-          "id": "ed2-09",
-          "legenda": "A Rural em Morro do Fogo, Érico Cardoso"
         }
       ],
       "_nota": "ed2-03 a 05: prints do Instagram enviados em 08/10/2026 (contador do canto recortado). Fotos ed2-08 a ed2-09 (04/12/2026): pasta RURAL SITE FOTOS do Drive (346 arquivos), conferida foto a foto por semelhança com as que já estavam no site; entraram as que faltavam, sem cópias nem quase iguais.",
@@ -357,7 +354,8 @@
           "id": "ed3-05"
         },
         {
-          "id": "ed3-06"
+          "id": "ed3-06",
+          "legenda": "Palhaço Fuzuê e Pusa Pinaud - 3ª edição"
         },
         {
           "id": "ed3-07",
@@ -384,9 +382,17 @@
         {
           "id": "ed3-13",
           "legenda": "Público assiste ao número do palhaço Fuzuê"
+        },
+        {
+          "id": "ed2-01",
+          "legenda": "A Rural na estrada, 3ª edição"
+        },
+        {
+          "id": "ed2-05",
+          "legenda": "Samba de roda da Comunidade Quilombola do Preá"
         }
       ],
-      "_nota": "ed3-04 a 06: vieram junto das fotos da 2ª, mas o banner (14 de maio, Preá...) e o lugar (mesma igrejinha e lona da ed3-01) são da 3ª. Fotos ed3-11 a ed3-13 (04/12/2026): pasta RURAL SITE FOTOS do Drive (346 arquivos), conferida foto a foto por semelhança com as que já estavam no site; entraram as que faltavam, sem cópias nem quase iguais."
+      "_nota": "ed3-04 a 06: vieram junto das fotos da 2ª, mas o banner (14 de maio, Preá...) e o lugar (mesma igrejinha e lona da ed3-01) são da 3ª. Fotos ed3-11 a ed3-13 (04/12/2026): pasta RURAL SITE FOTOS do Drive (346 arquivos), conferida foto a foto por semelhança com as que já estavam no site; entraram as que faltavam, sem cópias nem quase iguais. 08/12/2026: ed2-01 e ed2-05 passaram da 2ª para a 3ª (legendas da própria Denise dizem 3ª edição/Preá) e mural-12 (músicos do Preá) ganhou a 3ª."
     },
     {
       "n": 4,
@@ -648,7 +654,7 @@
           "legenda": "Apresentação do Santo Reis Estrela Guia"
         },
         {
-          "id": "ed6-14",
+          "id": "mural-62",
           "legenda": "Comunidade Quilombola Cachoeira das Araras"
         },
         {
@@ -664,7 +670,7 @@
           "legenda": "Performance em tecido marinho com Desa Aquino, no Baixão"
         },
         {
-          "id": "ed6-18",
+          "id": "mural-86",
           "legenda": "Performance circense com Desa Aquino, no Baixão"
         },
         {
@@ -725,7 +731,7 @@
       "pendente": false,
       "fotos": [
         {
-          "id": "ed7-15",
+          "id": "mural-79",
           "legenda": "Apresentação do Terno de Reis Estrela Guia, da Comunidade Quilombola do Baixão"
         },
         {
@@ -736,7 +742,8 @@
           "id": "ed7-60"
         },
         {
-          "id": "ed7-61"
+          "id": "ed7-61",
+          "legenda": "Pintura no rosto (foto: Erica Daniela)"
         },
         {
           "id": "ed7-52"
@@ -777,7 +784,7 @@
           "id": "ed7-47"
         },
         {
-          "id": "ed7-63",
+          "id": "mural-75",
           "legenda": "O público da Rural na Escola Municipal Orlando Spínola (foto: Erica Daniela)"
         },
         {
@@ -832,11 +839,11 @@
           "legenda": "Terno de reis “Santo Reis Estrela Guia” (foto: Erica Daniela)"
         },
         {
-          "id": "ed7-66",
+          "id": "mural-97",
           "legenda": "Apresentação do terno de reis no Baixão (foto: Erica Daniela)"
         },
         {
-          "id": "ed7-67",
+          "id": "mural-94",
           "legenda": "Terno de reis “Santo Reis Estrela Guia” (foto: Erica Daniela)"
         },
         {
@@ -856,24 +863,12 @@
           "legenda": "Chapéus de palha do terno de reis (foto: Erica Daniela)"
         },
         {
-          "id": "ed7-72",
-          "legenda": "O palhaço no picadeiro (foto: Erica Daniela)"
-        },
-        {
           "id": "ed7-73",
           "legenda": "Na exposição fotográfica (foto: Erica Daniela)"
         },
         {
-          "id": "ed7-74",
+          "id": "mural-74",
           "legenda": "Crianças do Baixão (foto: Erica Daniela)"
-        },
-        {
-          "id": "ed7-75",
-          "legenda": "Pintura no rosto (foto: Erica Daniela)"
-        },
-        {
-          "id": "ed7-76",
-          "legenda": "Público da Rural (foto: Erica Daniela)"
         },
         {
           "id": "ed7-77",
@@ -882,10 +877,6 @@
         {
           "id": "ed7-78",
           "legenda": "Terno de reis “Santo Reis Estrela Guia” (foto: Erica Daniela)"
-        },
-        {
-          "id": "ed7-79",
-          "legenda": "Público da Rural (foto: Erica Daniela)"
         },
         {
           "id": "ed7-80",
@@ -1176,12 +1167,12 @@
     },
     {
       "id": "ed2-01",
-      "edicao": 2,
+      "edicao": 3,
       "legenda": "Rural 3a edição"
     },
     {
       "id": "ed2-05",
-      "edicao": 2,
+      "edicao": 3,
       "legenda": "Samba de roda da comunidade quilombola do Preá - 3a edição"
     },
     {
@@ -1217,7 +1208,7 @@
       "edicao": 7
     },
     {
-      "id": "ed7-63",
+      "id": "mural-75",
       "edicao": 7,
       "legenda": "O público da Rural na Escola Municipal Orlando Spínola (foto: Erica Daniela)"
     },
@@ -1232,7 +1223,7 @@
       "legenda": "Retrato na 7ª edição (foto: Erica Daniela)"
     },
     {
-      "id": "ed7-75",
+      "id": "ed7-61",
       "edicao": 7,
       "legenda": "Pintura no rosto (foto: Erica Daniela)"
     },
@@ -1247,9 +1238,9 @@
       "edicao": 4
     },
     {
-      "id": "mural-07",
-      "legenda": "Cinema sob o céu estrelado - 2ª edição, em Morro do Fogo",
-      "edicao": 2
+      "id": "ed2-09",
+      "edicao": 2,
+      "legenda": "A Rural em Morro do Fogo, Érico Cardoso"
     },
     {
       "id": "mural-08",
@@ -1257,14 +1248,14 @@
       "edicao": 3
     },
     {
-      "id": "mural-09",
-      "legenda": "Retrospectiva da Rural",
-      "edicao": 3
+      "id": "ed3-03",
+      "edicao": 3,
+      "legenda": "O Palhaço Fuzuê interage com o público"
     },
     {
-      "id": "mural-10",
-      "legenda": "Retrospectiva da Rural",
-      "edicao": 2
+      "id": "ed2-06",
+      "edicao": 2,
+      "legenda": "Retrospectiva da Rural"
     },
     {
       "id": "mural-11",
@@ -1273,7 +1264,8 @@
     },
     {
       "id": "mural-12",
-      "legenda": "Retrospectiva da Rural"
+      "legenda": "Retrospectiva da Rural",
+      "edicao": 3
     },
     {
       "id": "mural-13",
@@ -1352,16 +1344,12 @@
     },
     {
       "id": "mural-26",
-      "edicao": 3
+      "edicao": 3,
+      "legenda": "número circense com o pahaço Fuzuê na rural -3a edição em preá"
     },
     {
       "id": "mural-27",
       "legenda": "Rural - 3a edição",
-      "edicao": 3
-    },
-    {
-      "id": "mural-28",
-      "legenda": "número circense com o pahaço Fuzuê na rural -3a edição em preá",
       "edicao": 3
     },
     {
@@ -1511,7 +1499,8 @@
     },
     {
       "id": "mural-62",
-      "edicao": 6
+      "edicao": 6,
+      "legenda": "Comunidade Quilombola Cachoeira das Araras"
     },
     {
       "id": "mural-63",
@@ -1559,11 +1548,8 @@
     },
     {
       "id": "mural-74",
-      "edicao": 7
-    },
-    {
-      "id": "mural-75",
-      "edicao": 7
+      "edicao": 7,
+      "legenda": "Crianças do Baixão (foto: Erica Daniela)"
     },
     {
       "id": "mural-76",
@@ -1579,7 +1565,8 @@
     },
     {
       "id": "mural-79",
-      "edicao": 7
+      "edicao": 7,
+      "legenda": "Apresentação do Terno de Reis Estrela Guia, da Comunidade Quilombola do Baixão"
     },
     {
       "id": "mural-80",
@@ -1598,24 +1585,17 @@
       "edicao": 7
     },
     {
-      "id": "mural-84",
-      "edicao": 3
-    },
-    {
       "id": "mural-85",
       "edicao": 6
     },
     {
       "id": "mural-86",
-      "edicao": 6
+      "edicao": 6,
+      "legenda": "Performance circense com Desa Aquino, no Baixão"
     },
     {
       "id": "mural-87",
       "edicao": 6
-    },
-    {
-      "id": "mural-88",
-      "edicao": 7
     },
     {
       "id": "mural-89",
@@ -1626,16 +1606,13 @@
       "edicao": 5
     },
     {
-      "id": "mural-92",
-      "edicao": 5
-    },
-    {
       "id": "mural-93",
       "edicao": 5
     },
     {
       "id": "mural-94",
-      "edicao": 7
+      "edicao": 7,
+      "legenda": "Terno de reis “Santo Reis Estrela Guia” (foto: Erica Daniela)"
     },
     {
       "id": "mural-95",
@@ -1647,31 +1624,11 @@
     },
     {
       "id": "mural-97",
-      "edicao": 7
-    },
-    {
-      "id": "ed1-02",
-      "edicao": 1,
-      "legenda": "A Rural viaja pela Bacia do Paramirim"
+      "edicao": 7,
+      "legenda": "Apresentação do terno de reis no Baixão (foto: Erica Daniela)"
     },
     {
       "id": "ed1-05",
-      "edicao": 1
-    },
-    {
-      "id": "ed1-06",
-      "edicao": 1
-    },
-    {
-      "id": "ed1-07",
-      "edicao": 1
-    },
-    {
-      "id": "ed1-08",
-      "edicao": 1
-    },
-    {
-      "id": "ed1-09",
       "edicao": 1
     },
     {
@@ -1680,32 +1637,14 @@
       "legenda": "Montagem para a exibição do filme na casa de Seu Zé, personagem do documentário “É no pé do morro, é lá no Cafundó”"
     },
     {
-      "id": "ed2-06",
-      "edicao": 2
-    },
-    {
-      "id": "ed2-07",
-      "edicao": 2
-    },
-    {
       "id": "ed2-08",
       "edicao": 2,
       "legenda": "Apresentação dos Reis da comunidade, em Canabravinha"
     },
     {
-      "id": "ed2-09",
-      "edicao": 2,
-      "legenda": "A Rural em Morro do Fogo, Érico Cardoso"
-    },
-    {
       "id": "ed3-02",
       "edicao": 3,
       "legenda": "O realizador Dario comenta a produção de “Vaqueiro do Nordeste”"
-    },
-    {
-      "id": "ed3-03",
-      "edicao": 3,
-      "legenda": "O Palhaço Fuzuê interage com o público"
     },
     {
       "id": "ed3-04",
@@ -1855,11 +1794,6 @@
       "legenda": "Apresentação do Santo Reis Estrela Guia"
     },
     {
-      "id": "ed6-14",
-      "edicao": 6,
-      "legenda": "Comunidade Quilombola Cachoeira das Araras"
-    },
-    {
       "id": "ed6-15",
       "edicao": 6,
       "legenda": "Palhaço Tiziu na Comunidade Quilombola do Baixão"
@@ -1873,11 +1807,6 @@
       "id": "ed6-17",
       "edicao": 6,
       "legenda": "Performance em tecido marinho com Desa Aquino, no Baixão"
-    },
-    {
-      "id": "ed6-18",
-      "edicao": 6,
-      "legenda": "Performance circense com Desa Aquino, no Baixão"
     },
     {
       "id": "ed6-19",
@@ -1895,16 +1824,7 @@
       "legenda": "Público da Comunidade Quilombola do Baixão"
     },
     {
-      "id": "ed7-15",
-      "edicao": 7,
-      "legenda": "Apresentação do Terno de Reis Estrela Guia, da Comunidade Quilombola do Baixão"
-    },
-    {
       "id": "ed7-60",
-      "edicao": 7
-    },
-    {
-      "id": "ed7-61",
       "edicao": 7
     },
     {
@@ -2016,16 +1936,6 @@
       "legenda": "Palhaço Milo Peligro (foto: Erica Daniela)"
     },
     {
-      "id": "ed7-66",
-      "edicao": 7,
-      "legenda": "Apresentação do terno de reis no Baixão (foto: Erica Daniela)"
-    },
-    {
-      "id": "ed7-67",
-      "edicao": 7,
-      "legenda": "Terno de reis “Santo Reis Estrela Guia” (foto: Erica Daniela)"
-    },
-    {
       "id": "ed7-68",
       "edicao": 7,
       "legenda": "Crianças do Baixão na plateia (foto: Erica Daniela)"
@@ -2041,24 +1951,9 @@
       "legenda": "Chapéus de palha do terno de reis (foto: Erica Daniela)"
     },
     {
-      "id": "ed7-72",
-      "edicao": 7,
-      "legenda": "O palhaço no picadeiro (foto: Erica Daniela)"
-    },
-    {
       "id": "ed7-73",
       "edicao": 7,
       "legenda": "Na exposição fotográfica (foto: Erica Daniela)"
-    },
-    {
-      "id": "ed7-74",
-      "edicao": 7,
-      "legenda": "Crianças do Baixão (foto: Erica Daniela)"
-    },
-    {
-      "id": "ed7-76",
-      "edicao": 7,
-      "legenda": "Público da Rural (foto: Erica Daniela)"
     },
     {
       "id": "ed7-77",
@@ -2069,11 +1964,6 @@
       "id": "ed7-78",
       "edicao": 7,
       "legenda": "Terno de reis “Santo Reis Estrela Guia” (foto: Erica Daniela)"
-    },
-    {
-      "id": "ed7-79",
-      "edicao": 7,
-      "legenda": "Público da Rural (foto: Erica Daniela)"
     },
     {
       "id": "ed7-80",
