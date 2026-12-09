@@ -522,18 +522,6 @@
       "pendente": false,
       "fotos": [
         {
-          "id": "trip-40",
-          "legenda": "Milo Peligro e o espetáculo “Circo Peligro” (foto de divulgação)"
-        },
-        {
-          "id": "trip-41",
-          "legenda": "Milo Peligro e o espetáculo “Circo Peligro” (foto de divulgação)"
-        },
-        {
-          "id": "trip-42",
-          "legenda": "Milo Peligro e o espetáculo “Circo Peligro” (foto de divulgação)"
-        },
-        {
           "id": "ed5-01",
           "legenda": "Card da Oficina de Formação Audiovisual com Neto Cajado, no CETEP da Bacia do Paramirim (25 de fevereiro)"
         },
@@ -544,6 +532,9 @@
         {
           "id": "ed5-03",
           "legenda": "Pré-produção da 5ª edição"
+        },
+        {
+          "id": "ed5-04"
         }
       ],
       "_nota": " Fotos ed5-02 a ed5-03 (04/12/2026): pasta RURAL SITE FOTOS do Drive (346 arquivos), conferida foto a foto por semelhança com as que já estavam no site; entraram as que faltavam, sem cópias nem quase iguais."
