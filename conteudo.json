@@ -219,8 +219,10 @@
           "legenda": "Montagem para a exibição do filme na casa de Seu Zé, personagem do documentário “É no pé do morro, é lá no Cafundó”"
         }
       ],
-      "release": [],
-      "_nota": " Fotos ed1-10 a ed1-10 (04/12/2026): pasta RURAL SITE FOTOS do Drive (346 arquivos), conferida foto a foto por semelhança com as que já estavam no site; entraram as que faltavam, sem cópias nem quase iguais."
+      "release": [
+        "ed1-release-01"
+      ],
+      "_nota": " Fotos ed1-10 a ed1-10 (04/12/2026): pasta RURAL SITE FOTOS do Drive (346 arquivos), conferida foto a foto por semelhança com as que já estavam no site; entraram as que faltavam, sem cópias nem quase iguais. 09/12/2026: a 1ª não tem release em PDF; o Rafa pediu uma página-resumo (ed1-release-01), feita a partir do cartaz, do release da 3ª e da lista de lugares da produção, com aviso no rodapé de que é resumo para o site."
     },
     {
       "n": 2,
@@ -286,8 +288,10 @@
           "legenda": "A Rural em Morro do Fogo, Érico Cardoso"
         }
       ],
-      "_nota": "ed2-03 a 05: prints do Instagram enviados em 08/10/2026 (contador do canto recortado). Fotos ed2-08 a ed2-09 (04/12/2026): pasta RURAL SITE FOTOS do Drive (346 arquivos), conferida foto a foto por semelhança com as que já estavam no site; entraram as que faltavam, sem cópias nem quase iguais.",
-      "release": []
+      "_nota": "ed2-03 a 05: prints do Instagram enviados em 08/10/2026 (contador do canto recortado). Fotos ed2-08 a ed2-09 (04/12/2026): pasta RURAL SITE FOTOS do Drive (346 arquivos), conferida foto a foto por semelhança com as que já estavam no site; entraram as que faltavam, sem cópias nem quase iguais. 09/12/2026: a 2ª não tem release em PDF; o Rafa pediu uma página-resumo (ed2-release-01), feita a partir do cartaz, do release da 3ª e da lista de lugares da produção, com aviso no rodapé de que é resumo para o site.",
+      "release": [
+        "ed2-release-01"
+      ]
     },
     {
       "n": 3,
